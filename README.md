@@ -1,2 +1,2 @@
 # tasks
-projeto sobre django
+projeto aula sobre django
